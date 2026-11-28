@@ -6,7 +6,7 @@
 Using Nextcloud and want access to your mail while on the go? NextMail Personal is the perfect app for you.
 Install NextMail Personal on your Android phone and get immediate access to your Nextcloud mail.
 
-- To install download the latest version of the APK to your Android phone and click on the apk to install.
+- To install: download the latest version of the APK onto your Android phone and tap the apk. The app will install and ask permission to have access to your storage. Storage access is required to save email attachments into your Download folder. 
 - Tap on the <img src="assets/nextmail-personal-icon.png" alt="NextMail Personal app icon" width="20" /> app icon to launch NextMail Personal and enter the URL of your Nextcloud server e.g. https://ivo.lv.tabdigital.cloud
 - Tap authorize via web and you will be sent to your Nextcloud webpage. Login with your <ins>Nextcloud</ins> username and password.
 - After successful login you will be asked to GRANT accesss to Nextmail to access your mail account. Tap GRANT.
