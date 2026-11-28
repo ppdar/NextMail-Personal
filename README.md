@@ -1,4 +1,7 @@
 # NextMail Personal
+
+<img src="assets/nextmail-personal-icon.png" alt="NextMail Personal app icon" width="128" />
+
 <img width="1024" height="500" alt="banner" src="https://github.com/user-attachments/assets/4d93272f-0c7e-4883-8eb9-86e3122ced8b" />
 
 
