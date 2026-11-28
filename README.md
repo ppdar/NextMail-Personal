@@ -1,4 +1,4 @@
-# NextMail-Personal
+# NextMail Personal
 <img width="1024" height="500" alt="banner" src="https://github.com/user-attachments/assets/4d93272f-0c7e-4883-8eb9-86e3122ced8b" />
 
 
