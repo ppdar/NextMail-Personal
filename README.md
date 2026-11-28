@@ -24,3 +24,7 @@ Need multi-account capability? Then NextMail Pro is your best solution. NextMail
 
 [Read the NextMail Personal Privacy Policy](PRIVACY_POLICY.md)
 
+## App License Agreement
+
+[Read the NextMail Personal App License Agreement](APP_LICENSE.md)
+
