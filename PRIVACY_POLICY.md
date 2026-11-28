@@ -3,20 +3,20 @@
 **Effective date:** 28 November 2026  
 **Last updated:** 28 November 2026
 
-NextMail Personal is an Android email client for Nextcloud Mail. This Privacy Policy explains how the app handles information when you install and use it.
+NextMail Personal and NextMail Pro (herein referred to as just "NextMail") is an Android email client for Nextcloud Mail. This Privacy Policy explains how the app handles information when you install and use it.
 
 ## 1. Who is responsible for your information
 
-The developer and data controller for NextMail Personal is:
+The developer and data controller for NextMail is:
 
 Name/company: ppdardev  
 Email: ppdardev@gmail.com
 
-This Privacy Policy applies only to the NextMail Personal mobile application. Your Nextcloud server and email provider may have their own privacy policies.
+This Privacy Policy applies only to the NextMail mobile application. Your Nextcloud server and email provider may have their own privacy policies.
 
 ## 2. Scope
 
-NextMail Personal does not create a separate email account or account profile for you. You connect the app to a Nextcloud server that you already use.
+NextMail does not create a separate email account or account profile for you. You connect the app to a Nextcloud server that you already use.
 
 The app communicates with the Nextcloud server you configure in order to list, read, send, reply to, forward, delete, and move email messages.
 
@@ -48,7 +48,7 @@ This information comes from your configured Nextcloud server and remains tied to
 
 ### Local information
 
-To improve the responsiveness of the app NextMail Personal will cache information locally on your mobile device, including:
+To improve the responsiveness of the app NextMail will cache information locally on your mobile device, including:
 
 - message summaries and message bodies
 - unread message content
@@ -63,7 +63,7 @@ The app does not collect advertising IDs, device identifiers, contacts, location
 
 ## 4. How the information is used
 
-NextMail Personal uses the information described above only to provide the app’s features, including:
+NextMail uses the information described above only to provide the app’s features, including:
 
 - Signing in to your Nextcloud account
 - Showing folders and message lists
@@ -82,7 +82,7 @@ The app itself does not:
 - Run advertising SDKs
 - Run analytics SDKs
 - Run crash-reporting SDKs that transmit message content
-- Require you to create a NextMail Personal account
+- Require you to create a NextMail account
 - Upload your mailbox data to a developer-operated server
 - Use your email content for training, profiling, or marketing
 
@@ -102,7 +102,7 @@ HTML emails may contain links, images, or other remote resources. Links are disa
 
 ### Distribution platforms
 
-If you download the app from GitHub or Google Play, those platforms may collect information about the download or installation under their own privacy policies. NextMail Personal does not send your mailbox content to GitHub or Google Play.
+If you download the app from GitHub or Google Play, those platforms may collect information about the download or installation under their own privacy policies. NextMail does not send your mailbox content to GitHub or Google Play.
 
 ### Bundled libraries
 
@@ -129,11 +129,11 @@ Because emails are stored on your configured Nextcloud server, deletion or reten
 
 The app uses encrypted local storage for credentials where supported by the device. Communication with your mailbox depends on the Nextcloud server URL you configure and the security settings of that server.
 
-Cached message bodies and attachments are stored in app-private storage but are not separately end-to-end encrypted by NextMail Personal. You should protect your device with a secure lock screen and keep your device software updated.
+Cached message bodies and attachments are stored in app-private storage but are not separately end-to-end encrypted by NextMail. You should protect your device with a secure lock screen and keep your device software updated.
 
 ## 9. Permissions used
 
-NextMail Personal requests the following Android permissions:
+NextMail requests the following Android permissions:
 
 - **INTERNET** — to communicate with your configured Nextcloud server and load email content
 - **ACCESS_NETWORK_STATE** — to check network availability
@@ -157,17 +157,17 @@ If you delete a message, cache entry, pinned item, or account from the app, that
 
 ## 11. Children
 
-NextMail Personal is not directed to children under 13, or under 16 in jurisdictions where that higher age applies. The app is intended for users who are authorized to access their own email accounts.
+NextMail is not directed to children under 13, or under 16 in jurisdictions where that higher age applies. The app is intended for users who are authorized to access their own email accounts.
 
 ## 12. Changes to this policy
 
-This Privacy Policy may be updated as the app changes. The current version will always be available in the NextMail Personal public repository.
+This Privacy Policy may be updated as the app changes. The current version will always be available in the NextMail public repository.
 
 Material changes will be reflected by updating the “Last updated” date above.
 
 ## 13. Contact
 
-If you have questions about this Privacy Policy or how NextMail Personal handles information, contact:
+If you have questions about this Privacy Policy or how NextMail handles information, contact:
 
 **ppdardev**  
 **Email:** ppdardev@gmail.com
