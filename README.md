@@ -1,2 +1,19 @@
 # NextMail-Personal
-If you are using NextCloud and need to access to your inbox from your mobile phone then NextMail Personal is a perfect companion. No ads, no in-app purchases, just a clean simple app. 
+<img width="1024" height="500" alt="banner" src="https://github.com/user-attachments/assets/4d93272f-0c7e-4883-8eb9-86e3122ced8b" />
+
+
+Using Nextcloud and need to access to your email on your mobile? NextMail Personal is the perfect solution. No ads, no in-app purchases, just a clean simple app.
+
+- To install download the latest version of the APK to your Android phone and click on the apk to install.
+- Tap on the icon to launch the app and you will be asked to enter the URL of your Nextcloud server e.g. https://ivo.lv.tabdigital.cloud
+- Tap authorize via web and you will be taken to the Nextcloud server webpage to login with your account username and password.
+- After successful login you will be asked to confirm by Nextcloud to GRANT accesss to Nextmail app to access your emails. Tap GRANT.
+- Close the web-browser and Nextmail now has permissions to list, open, send, reply, delete email in your Nextcloud account.
+
+Need multi-account capability? Then NextMail Pro is your best solution. NextMail Pro allows you to add multiple Nextcloud servers to your NextMail app and seamlessly switch between the different accounts.
+
+## Download
+<!-- APK_START -->
+* **Latest APK:** [app-v1.0.0.apk](https://github.com)
+<!-- APK_END -->
+
