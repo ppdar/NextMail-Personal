@@ -104,7 +104,7 @@ We may update this Agreement from time to time. The latest version will be made 
 
 ## 13. Governing law
 
-This Agreement is governed by the laws of the relevant juristictions, without regard to conflict-of-law rules.
+This Agreement is governed by the laws of the relevant jurisdictions, without regard to conflict-of-law rules.
 
 ## 14. Contact
 
