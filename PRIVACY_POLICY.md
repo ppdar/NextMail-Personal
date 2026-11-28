@@ -53,7 +53,7 @@ To improve the responsiveness of the app NextMail will cache information locally
 - message summaries and message bodies
 - unread message content
 - Pinned/favorite messages
-- Friends contact email addresses
+- Nextcloud contact email addresses
 
 ### Device and network information
 
@@ -153,7 +153,7 @@ You can:
 - Keep links disabled in email messages when you do not want links to be clickable
 - Control access to your mailbox through your Nextcloud server settings
 
-If you delete a message, cache entry, pinned item, or account from the app, that action may also affect the corresponding data on your configured Nextcloud server.
+If you delete a message that action may also affect the corresponding data on your configured Nextcloud server, while deleting cache entries, pinned items, or account from the app will delete data on the device.
 
 ## 11. Children
 
