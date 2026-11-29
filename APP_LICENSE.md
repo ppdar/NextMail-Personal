@@ -3,7 +3,7 @@
 **Effective date:** 28 November 2026  
 **Last updated:** 28 November 2026
 
-This App License Agreement (“Agreement”) is between you and **ppdardev** (“Developer”, “we”, “us”). It governs your use of the **NextMail Personal** Android application (“App”).
+This App License Agreement (“Agreement”) is between you and **ppdardev** (“Developer”, “we”, “us”). It governs your use of the **NextMail Personal** and **NextMail Pro** (herein referred to as "NextMail") Android application (“App”).
 
 By downloading, installing, opening, or using the App, you agree to this Agreement. If you do not agree, do not install or use the App.
 
@@ -100,7 +100,7 @@ Sections about ownership, disclaimers, limitations of liability, and dispute res
 
 ## 12. Changes to this Agreement
 
-We may update this Agreement from time to time. The latest version will be made available in the NextMail Personal public repository or through the App’s official download page.
+We may update this Agreement from time to time. The latest version will be made available in the NextMail public repository or through the App’s official download page.
 
 ## 13. Governing law
 
