@@ -1,7 +1,7 @@
 # NextMail Personal App License Agreement
 
 **Effective date:** 28 November 2026  
-**Last updated:** 28 November 2026
+**Last updated:** 29 November 2026
 
 This App License Agreement (“Agreement”) is between you and **ppdardev** (“Developer”, “we”, “us”). It governs your use of the **NextMail Personal** and **NextMail Pro** (herein referred to as "NextMail") Android application (“App”).
 
@@ -104,9 +104,17 @@ We may update this Agreement from time to time. The latest version will be made 
 
 ## 13. Governing law
 
-This Agreement is governed by the laws of the relevant jurisdictions, without regard to conflict-of-law rules.
+This Agreement shall be governed by and construed in accordance with the laws of Thailand, without regard to its conflict-of-law principles. However, if you are a consumer residing in a jurisdiction with mandatory consumer protection laws that cannot be waived by contract (such as the European Union or certain U.S. states), nothing in this Agreement deprives you of the protection afforded to you by those mandatory provisions.
 
-## 14. Contact
+## 14. Venue / dispute resolution
+
+Any dispute, claim, or controversy arising out of or relating to this Agreement or the App shall be resolved exclusively by the competent courts located in Bangkok, Thailand. You and the Developer consent to the exclusive jurisdiction and venue of those courts and waive any objection based on inconvenient forum, to the extent permitted by applicable law. If you are a consumer, this section applies only to the extent permitted by the mandatory consumer protection laws of your jurisdiction.
+
+## 15. Third-party beneficiary (Google)
+
+This Agreement is entered into only between you and ppdardev (“Developer”). Google LLC, Google Play, and their affiliates are not parties to this Agreement and have no rights, obligations, or responsibilities under it. Google is not responsible for the App, its content, maintenance, support, security, updates, or for any claim, loss, or liability arising out of or relating to your use of the App or this Agreement. No third party has any right to enforce this Agreement.
+
+## 16. Contact
 
 If you have questions about this Agreement, contact:
 
