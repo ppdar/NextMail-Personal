@@ -1,10 +1,10 @@
-# NextMail Personal       <img src="assets/nextmail-personal-icon.png" align="right" alt="NextMail Personal app icon" width="40" />
+# NextMail       <img src="assets/nextmail-personal-icon.png" align="right" alt="NextMail Personal app icon" width="40" />
 
 <img width="1024" height="500" alt="banner" src="https://github.com/user-attachments/assets/4d93272f-0c7e-4883-8eb9-86e3122ced8b" />
 
 
-Using Nextcloud and want access to your mail while on the go? NextMail Personal is the perfect app for you.
-Install NextMail Personal on your Android phone and get immediate access to your Nextcloud mail.
+Are you using Nextcloud and want access to your mail while on the go? NextMail is the perfect app for you.
+Install NextMail Personal or NextMail Pro on your Android phone and get immediate access to your Nextcloud mail.
 
 - To install: download the latest version of the APK onto your Android phone and tap the apk. The app will install and ask permission for access to your storage. Storage access is required to save email attachments into your Download folder. 
 - Tap on the <img src="assets/nextmail-personal-icon.png" alt="NextMail Personal app icon" width="20" /> app icon to launch NextMail Personal and enter the URL of your Nextcloud server e.g. https://ivo.lv.tabdigital.cloud
