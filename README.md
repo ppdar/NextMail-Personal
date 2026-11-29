@@ -3,7 +3,7 @@
 <img width="1024" height="500" alt="banner" src="https://github.com/user-attachments/assets/4d93272f-0c7e-4883-8eb9-86e3122ced8b" />
 
 
-Are you using Nextcloud and want access to your mail while on the go? NextMail is the perfect app for you.
+Using Nextcloud and need access to your mail while on the go? NextMail is the perfect mobile companion.
 Install NextMail Personal or NextMail Pro on your Android phone and get immediate access to your Nextcloud mail.
 
 - To install: download the latest version of the APK onto your Android phone and tap the apk. The app will install and ask permission for access to your storage. Storage access is required to save email attachments into your Download folder. 
