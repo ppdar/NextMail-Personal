@@ -17,7 +17,7 @@ Need multi-account capability? Then NextMail Pro is your best solution. NextMail
 
 ## Download
 <!-- APK_START -->
-* **Latest APK:** [nextmail-personal-v0.1.0-code3.apk](https://github.com/ppdar/NextMail-Personal/releases/download/v0.1.0-code3/nextmail-personal-v0.1.0-code3.apk)
+* **Latest APK:** [nextmail-personal-v0.2.0-code3.apk](https://github.com/ppdar/NextMail-Personal/releases/download/v0.2.0-code3/nextmail-personal-v0.2.0-code3.apk)
 <!-- APK_END -->
 
 ## Privacy Policy
