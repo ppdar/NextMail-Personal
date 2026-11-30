@@ -1,1 +1,9 @@
-
+nextmail-personal-v0.2.0-code3
+- +added: options menu. Tap cogwheel to open options
+- ~account disconnect relocated to inside options menu
+- +Enable notifications
+- +Prune cache
+- +Clear cache
+- +user adjustable Server sync polling (mins)
+- +user adjustable Message cache alive time (hours)
+- +user adjustable prefetch cache alive time (hours)
